@@ -102,9 +102,8 @@ Client and employer projects. Code is private; happy to walk through the design 
 JavaScript tutorials and interview problems from my channel [QuickToLearn](https://www.youtube.com/@quicktolearn7687), refreshed every night.
 
 <!-- YOUTUBE-LIST:START -->
-- [Problem 7: Write a program to count the number of vowels in a string🔥](https://www.youtube.com/watch?v=deixO5Ij23M)
-- [Problem: 6 How to remove duplicate from an array 🔥](https://www.youtube.com/watch?v=-SnZwgiYU38)
-- [Problem: 5 How to reverse array 🔥](https://www.youtube.com/watch?v=97lGngAHtG8)
+- [🔥 How to send a email using Nodemailer in node js ✨✨](https://www.youtube.com/watch?v=NWO3OG0YYtI)
+- [Part -1. Explain basic of Javascript , Variables , Datatype and typeOf operator.](https://www.youtube.com/watch?v=x5xh8wdcGgQ)
 <!-- YOUTUBE-LIST:END -->
 
 ## GitHub activity
